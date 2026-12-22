@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+qdrant-client
+fastembed
+rank-bm25
+httpx
+pydantic
+python-dotenv
+langchain-groq
+langgraph
+python-dotenv
+jsonpointer
+jsonpatch
